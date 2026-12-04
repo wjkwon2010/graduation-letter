@@ -9,17 +9,6 @@ export function initCommon(config) {
   for (const line of config.commonMessage) {
     box.append(Object.assign(document.createElement("p"), { textContent: line }));
   }
-  const gallery = document.getElementById("gallery");
-  if (!config.gallery.length) {
-    gallery.append(Object.assign(document.createElement("p"), { className: "small", textContent: "사진을 준비하고 있어요." }));
-  }
-  for (const photo of config.gallery) {
-    const figure = document.createElement("figure");
-    const img = Object.assign(document.createElement("img"), { src: photo.src, alt: photo.caption || "학생회 활동 사진", loading: "lazy" });
-    figure.append(img);
-    if (photo.caption) figure.append(Object.assign(document.createElement("figcaption"), { textContent: photo.caption }));
-    gallery.append(figure);
-  }
 }
 
 export function initLetter(config) {

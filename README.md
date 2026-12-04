@@ -10,11 +10,7 @@ PORTS 탭에서 8000번 주소를 엽니다. (파일을 직접 더블클릭하�
 
 ## 꾸미기: data/public-config.json
 - 학교 이름과 문구를 바꿉니다.
-- 사진: `assets/images/`에 넣고 `"gallery": [{"src": "assets/images/a.jpg", "caption": "체육대회"}]`
 - 음악: `assets/sounds/`에 넣고 `"music": "assets/sounds/bgm.mp3"` (사용 권한이 있는 파일만)
-
-**주의:** 여기 올린 사진은 본인 확인 없이 누구나 볼 수 있고 기록에 남습니다.
-사진 속 사람의 동의를 받고, 촬영 위치 정보(EXIF)를 지운 뒤 올리세요.
 
 ## 배포
 Settings > Pages > Source를 **GitHub Actions**로 선택한 뒤 main에 push합니다.
